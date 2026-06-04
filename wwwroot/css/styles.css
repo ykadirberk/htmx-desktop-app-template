@@ -1,0 +1,64 @@
+/* Reset some default browser margins */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #202020;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; /* Fill the whole window height */
+}
+
+.box {
+    background: #2D2D2D;
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid #444;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    max-width: 400px;
+}
+
+h1 {
+    color: #60CDFF; /* WinUI 3 accent color */
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+}
+
+p {
+    color: #CCCCCC;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Style the button to look like a Windows 11 button */
+button {
+    background-color: #0078D4; /* Standard Windows blue */
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+    button:hover {
+        background-color: #005A9E; /* Darker blue on hover */
+    }
+
+    button:active {
+        background-color: #004578;
+    }
+
+#statusMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #10B981; /* A nice success green */
+}
